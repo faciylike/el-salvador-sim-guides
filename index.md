@@ -71,3 +71,10 @@ layout: default
 
 　　总之，在萨尔瓦多搞定一张手机卡，流程比想象中简单。它就像一把钥匙，能帮你更深入地探索这个充满活力的中美洲国家。祝你旅途畅通，网络满格！
 　　<<<END_
+
+<!-- crosslink -->
+---
+
+## 相关指南
+
+- [El Salvador eSIM/流量卡价格与覆盖](https://azpetavircava.github.io/el-salvador-data-plans)
